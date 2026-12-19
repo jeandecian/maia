@@ -14,8 +14,14 @@
     "windows": [
       {
         "title": "maia-shell",
-        "width": 800,
-        "height": 600
+        "width": 56,
+        "height": 56,
+        "resizable": true,
+        "decorations": false,
+        "transparent": true,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "shadow": false
       }
     ],
     "security": {
